@@ -5,9 +5,9 @@ export const site = {
   whatsappNumber: "212610336499",
   phoneDisplay: "+212 6 10 33 64 99",
   socials: {
-    instagram: "https://www.instagram.com/nlivrilik1/",
+    instagram: "https://www.instagram.com/nlivri_lik/",
     facebook: "https://www.facebook.com/profile.php?id=61575807004445",
-    tiktok: "https://www.tiktok.com/@nlivrilik",
+    tiktok: "https://www.tiktok.com/@nlivrilikmaroc",
   },
 } as const
 
