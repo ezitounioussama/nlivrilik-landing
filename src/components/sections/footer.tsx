@@ -75,6 +75,16 @@ export function Footer() {
                 </a>
               </li>
             ))}
+            <li>
+              <a
+                href={site.appUrl}
+                target="_blank"
+                rel="noopener"
+                className="text-sm transition-colors hover:text-primary"
+              >
+                {t("footer.app")}
+              </a>
+            </li>
           </ul>
         </div>
 
