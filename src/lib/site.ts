@@ -1,6 +1,7 @@
 export const site = {
   name: "NlivriLik",
   url: "https://nlivrilik.ma",
+  appUrl: "https://www.appnlivrilik.ma",
   whatsappNumber: "212610336499",
   phoneDisplay: "+212 6 10 33 64 99",
   socials: {
